@@ -1,0 +1,711 @@
+{
+  "name": "Agent Forge Universe",
+  "total": 100,
+  "clients": [
+    "Claude Code",
+    "OpenAI Codex",
+    "Google Antigravity"
+  ],
+  "projects": [
+    {
+      "name": "agent-memory-kit",
+      "description": "Portable long-term memory patterns and local-first stores for coding agents.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-memory-kit",
+      "status": "created"
+    },
+    {
+      "name": "agent-task-router",
+      "description": "Route coding tasks to specialized agents using transparent rules.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-task-router",
+      "status": "created"
+    },
+    {
+      "name": "agent-toolbox",
+      "description": "A reusable command-line toolbox for agent workflows.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-toolbox",
+      "status": "created"
+    },
+    {
+      "name": "agent-eval-harness",
+      "description": "Evaluate agent outputs with repeatable test cases and scorecards.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-eval-harness",
+      "status": "created"
+    },
+    {
+      "name": "agent-trace-viewer",
+      "description": "Inspect tool calls, decisions, and execution traces from agent runs.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-trace-viewer",
+      "status": "created"
+    },
+    {
+      "name": "agent-prompt-linter",
+      "description": "Lint prompts for ambiguity, missing constraints, and unsafe instructions.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-prompt-linter",
+      "status": "created"
+    },
+    {
+      "name": "agent-context-budgeter",
+      "description": "Measure and optimize context usage for coding agents.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-context-budgeter",
+      "status": "created"
+    },
+    {
+      "name": "agent-session-replay",
+      "description": "Replay recorded agent sessions for debugging and evaluation.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-session-replay",
+      "status": "created"
+    },
+    {
+      "name": "agent-workflow-runner",
+      "description": "Run portable multi-step agent workflows from declarative files.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-workflow-runner",
+      "status": "planned"
+    },
+    {
+      "name": "agent-policy-guard",
+      "description": "Apply local policy checks before agent tools execute.",
+      "family": "agent-core",
+      "url": "https://github.com/infoautoforgeai-a11y/agent-policy-guard",
+      "status": "created"
+    },
+    {
+      "name": "claude-code-skill-starter",
+      "description": "Starter templates and validators for Claude Code skills.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-skill-starter",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-hook-library",
+      "description": "Reusable Claude Code hooks for safe developer workflows.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-hook-library",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-project-setup",
+      "description": "Bootstrap consistent Claude Code project instructions and settings.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-project-setup",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-reviewer",
+      "description": "Review code changes using structured Claude Code workflows.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-reviewer",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-test-helper",
+      "description": "Generate and run focused test plans from repository context.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-test-helper",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-docs-agent",
+      "description": "Maintain project documentation with repository-aware workflows.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-docs-agent",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-refactor-agent",
+      "description": "Plan and verify safe incremental refactors.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-refactor-agent",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-security-agent",
+      "description": "Run defensive security reviews and remediation checklists.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-security-agent",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-release-agent",
+      "description": "Prepare changelogs, release notes, and release checklists.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-release-agent",
+      "status": "planned"
+    },
+    {
+      "name": "claude-code-debug-agent",
+      "description": "Triage errors and guide reproducible debugging.",
+      "family": "claude-code",
+      "url": "https://github.com/infoautoforgeai-a11y/claude-code-debug-agent",
+      "status": "planned"
+    },
+    {
+      "name": "codex-skill-starter",
+      "description": "Portable skill and instruction templates for OpenAI Codex.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-skill-starter",
+      "status": "planned"
+    },
+    {
+      "name": "codex-task-runner",
+      "description": "A task runner for repeatable Codex coding workflows.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-task-runner",
+      "status": "planned"
+    },
+    {
+      "name": "codex-repo-auditor",
+      "description": "Audit repository structure, scripts, tests, and metadata.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-repo-auditor",
+      "status": "planned"
+    },
+    {
+      "name": "codex-pr-assistant",
+      "description": "Prepare pull requests with summaries and verification evidence.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-pr-assistant",
+      "status": "planned"
+    },
+    {
+      "name": "codex-test-repair",
+      "description": "Diagnose failing tests and propose minimal fixes.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-test-repair",
+      "status": "planned"
+    },
+    {
+      "name": "codex-dependency-audit",
+      "description": "Review dependency changes and supply-chain risk.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-dependency-audit",
+      "status": "planned"
+    },
+    {
+      "name": "codex-migration-helper",
+      "description": "Plan and validate framework and API migrations.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-migration-helper",
+      "status": "planned"
+    },
+    {
+      "name": "codex-api-builder",
+      "description": "Scaffold typed API endpoints and contract tests.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-api-builder",
+      "status": "planned"
+    },
+    {
+      "name": "codex-database-helper",
+      "description": "Create safe database migration and query workflows.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-database-helper",
+      "status": "planned"
+    },
+    {
+      "name": "codex-performance-agent",
+      "description": "Profile bottlenecks and propose measurable optimizations.",
+      "family": "codex",
+      "url": "https://github.com/infoautoforgeai-a11y/codex-performance-agent",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-workspace-kit",
+      "description": "Workspace conventions and reusable workflows for Google Antigravity.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-workspace-kit",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-agent-recipes",
+      "description": "Portable agent recipes for common engineering tasks.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-agent-recipes",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-browser-tester",
+      "description": "Browser-based UI verification workflows and checklists.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-browser-tester",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-ui-builder",
+      "description": "Build accessible UI components from structured specifications.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-ui-builder",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-docs-helper",
+      "description": "Create and maintain technical documentation.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-docs-helper",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-qa-runner",
+      "description": "Run structured quality assurance plans.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-qa-runner",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-debug-toolkit",
+      "description": "Collect evidence and isolate software defects.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-debug-toolkit",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-security-review",
+      "description": "Review application security controls and common risks.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-security-review",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-release-kit",
+      "description": "Prepare release readiness and deployment checklists.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-release-kit",
+      "status": "planned"
+    },
+    {
+      "name": "antigravity-project-planner",
+      "description": "Turn product requirements into implementation plans.",
+      "family": "antigravity",
+      "url": "https://github.com/infoautoforgeai-a11y/antigravity-project-planner",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-server-starter",
+      "description": "Minimal patterns for building Model Context Protocol servers.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-server-starter",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-client-toolkit",
+      "description": "Reusable MCP client utilities and examples.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-client-toolkit",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-registry-index",
+      "description": "A searchable metadata index for MCP servers and tools.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-registry-index",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-schema-checker",
+      "description": "Validate MCP tool schemas and argument examples.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-schema-checker",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-permission-auditor",
+      "description": "Audit MCP tool permissions and side-effect declarations.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-permission-auditor",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-connector-tests",
+      "description": "Contract tests for MCP tools and connectors.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-connector-tests",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-local-gateway",
+      "description": "A local gateway for routing to configured MCP servers.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-local-gateway",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-tool-docgen",
+      "description": "Generate readable documentation from MCP tool schemas.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-tool-docgen",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-health-monitor",
+      "description": "Check configured MCP servers and report availability.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-health-monitor",
+      "status": "planned"
+    },
+    {
+      "name": "mcp-config-manager",
+      "description": "Manage portable MCP configuration profiles.",
+      "family": "mcp",
+      "url": "https://github.com/infoautoforgeai-a11y/mcp-config-manager",
+      "status": "planned"
+    },
+    {
+      "name": "repo-health-check",
+      "description": "Check repository health, structure, metadata, and maintenance signals.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/repo-health-check",
+      "status": "planned"
+    },
+    {
+      "name": "readme-quality-check",
+      "description": "Score README completeness and flag missing essentials.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/readme-quality-check",
+      "status": "planned"
+    },
+    {
+      "name": "license-inspector",
+      "description": "Inspect repository license metadata and license files.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/license-inspector",
+      "status": "planned"
+    },
+    {
+      "name": "dependency-drift-watch",
+      "description": "Detect dependency drift and outdated version constraints.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/dependency-drift-watch",
+      "status": "planned"
+    },
+    {
+      "name": "secret-hygiene-check",
+      "description": "Detect accidentally committed secret-like strings locally.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/secret-hygiene-check",
+      "status": "planned"
+    },
+    {
+      "name": "workflow-validator",
+      "description": "Validate GitHub Actions workflow structure and permissions.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/workflow-validator",
+      "status": "planned"
+    },
+    {
+      "name": "ci-failure-triage",
+      "description": "Summarize CI failures and map them to likely causes.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/ci-failure-triage",
+      "status": "planned"
+    },
+    {
+      "name": "release-notes-maker",
+      "description": "Draft release notes from commits and merged pull requests.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/release-notes-maker",
+      "status": "planned"
+    },
+    {
+      "name": "changelog-curator",
+      "description": "Maintain consistent changelog entries.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/changelog-curator",
+      "status": "planned"
+    },
+    {
+      "name": "issue-label-router",
+      "description": "Suggest issue labels and routing based on issue text.",
+      "family": "repo-quality",
+      "url": "https://github.com/infoautoforgeai-a11y/issue-label-router",
+      "status": "planned"
+    },
+    {
+      "name": "test-plan-generator",
+      "description": "Generate risk-based test plans from changed files.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/test-plan-generator",
+      "status": "planned"
+    },
+    {
+      "name": "unit-test-starter",
+      "description": "Create small, maintainable unit test scaffolds.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/unit-test-starter",
+      "status": "planned"
+    },
+    {
+      "name": "integration-test-kit",
+      "description": "Reusable integration testing patterns and fixtures.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/integration-test-kit",
+      "status": "planned"
+    },
+    {
+      "name": "e2e-test-recipes",
+      "description": "Portable end-to-end test recipes for web applications.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/e2e-test-recipes",
+      "status": "planned"
+    },
+    {
+      "name": "api-contract-checker",
+      "description": "Check API contracts and compatibility.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/api-contract-checker",
+      "status": "planned"
+    },
+    {
+      "name": "coverage-gap-finder",
+      "description": "Identify important untested code paths.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/coverage-gap-finder",
+      "status": "planned"
+    },
+    {
+      "name": "flaky-test-tracker",
+      "description": "Track and diagnose intermittent test failures.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/flaky-test-tracker",
+      "status": "planned"
+    },
+    {
+      "name": "mock-data-factory",
+      "description": "Generate deterministic mock data for tests.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/mock-data-factory",
+      "status": "planned"
+    },
+    {
+      "name": "accessibility-test-kit",
+      "description": "Automate basic accessibility checks and reporting.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/accessibility-test-kit",
+      "status": "planned"
+    },
+    {
+      "name": "performance-test-starter",
+      "description": "Set up repeatable performance smoke tests.",
+      "family": "testing",
+      "url": "https://github.com/infoautoforgeai-a11y/performance-test-starter",
+      "status": "planned"
+    },
+    {
+      "name": "secure-config-auditor",
+      "description": "Review configuration for insecure defaults and exposed settings.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/secure-config-auditor",
+      "status": "planned"
+    },
+    {
+      "name": "threat-model-starter",
+      "description": "Create lightweight threat models for software projects.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/threat-model-starter",
+      "status": "planned"
+    },
+    {
+      "name": "auth-flow-reviewer",
+      "description": "Review authentication and session handling patterns.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/auth-flow-reviewer",
+      "status": "planned"
+    },
+    {
+      "name": "input-validation-kit",
+      "description": "Reusable input validation and sanitization patterns.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/input-validation-kit",
+      "status": "planned"
+    },
+    {
+      "name": "supply-chain-checklist",
+      "description": "Check dependency and build supply-chain hygiene.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/supply-chain-checklist",
+      "status": "planned"
+    },
+    {
+      "name": "container-hardening-kit",
+      "description": "Secure container defaults and image build practices.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/container-hardening-kit",
+      "status": "planned"
+    },
+    {
+      "name": "webhook-signature-checker",
+      "description": "Verify signed webhook requests safely.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/webhook-signature-checker",
+      "status": "planned"
+    },
+    {
+      "name": "permission-matrix-tool",
+      "description": "Document and test role and permission matrices.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/permission-matrix-tool",
+      "status": "planned"
+    },
+    {
+      "name": "privacy-data-map",
+      "description": "Map data collection, retention, and access paths.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/privacy-data-map",
+      "status": "planned"
+    },
+    {
+      "name": "security-fix-verifier",
+      "description": "Verify security remediation with focused regression tests.",
+      "family": "security",
+      "url": "https://github.com/infoautoforgeai-a11y/security-fix-verifier",
+      "status": "planned"
+    },
+    {
+      "name": "browser-agent-recipes",
+      "description": "Reusable browser automation recipes for agent workflows.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/browser-agent-recipes",
+      "status": "planned"
+    },
+    {
+      "name": "form-test-runner",
+      "description": "Test form behavior and validation in browser sessions.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/form-test-runner",
+      "status": "planned"
+    },
+    {
+      "name": "web-snapshot-diff",
+      "description": "Compare page snapshots to detect UI regressions.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/web-snapshot-diff",
+      "status": "planned"
+    },
+    {
+      "name": "link-integrity-checker",
+      "description": "Find broken and redirected links in documentation.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/link-integrity-checker",
+      "status": "planned"
+    },
+    {
+      "name": "website-smoke-tests",
+      "description": "Run basic availability and page behavior checks.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/website-smoke-tests",
+      "status": "planned"
+    },
+    {
+      "name": "scrape-policy-checker",
+      "description": "Check web collection plans against robots and site policies.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/scrape-policy-checker",
+      "status": "planned"
+    },
+    {
+      "name": "browser-session-notes",
+      "description": "Record browser workflow steps for reproducibility.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/browser-session-notes",
+      "status": "planned"
+    },
+    {
+      "name": "ui-accessibility-audit",
+      "description": "Audit common UI accessibility issues.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/ui-accessibility-audit",
+      "status": "planned"
+    },
+    {
+      "name": "visual-regression-kit",
+      "description": "Set up visual regression checks for web interfaces.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/visual-regression-kit",
+      "status": "planned"
+    },
+    {
+      "name": "web-research-organizer",
+      "description": "Organize public-source research with citations and provenance.",
+      "family": "browser",
+      "url": "https://github.com/infoautoforgeai-a11y/web-research-organizer",
+      "status": "planned"
+    },
+    {
+      "name": "rag-ingestion-kit",
+      "description": "Build reproducible document ingestion pipelines for retrieval.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/rag-ingestion-kit",
+      "status": "planned"
+    },
+    {
+      "name": "embedding-benchmark",
+      "description": "Compare embedding models with repeatable evaluation sets.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/embedding-benchmark",
+      "status": "planned"
+    },
+    {
+      "name": "retrieval-eval-suite",
+      "description": "Evaluate retrieval quality with labeled query sets.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/retrieval-eval-suite",
+      "status": "planned"
+    },
+    {
+      "name": "local-model-runner",
+      "description": "Run and inspect local language model workflows.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/local-model-runner",
+      "status": "planned"
+    },
+    {
+      "name": "llm-cost-estimator",
+      "description": "Estimate token and inference costs from usage traces.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/llm-cost-estimator",
+      "status": "planned"
+    },
+    {
+      "name": "prompt-test-cases",
+      "description": "Maintain regression tests for prompts and structured outputs.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/prompt-test-cases",
+      "status": "planned"
+    },
+    {
+      "name": "structured-output-checker",
+      "description": "Validate JSON and schema-constrained model outputs.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/structured-output-checker",
+      "status": "planned"
+    },
+    {
+      "name": "data-pipeline-agent",
+      "description": "Create and verify small data engineering workflows.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/data-pipeline-agent",
+      "status": "planned"
+    },
+    {
+      "name": "sql-review-agent",
+      "description": "Review SQL for correctness, safety, and performance.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/sql-review-agent",
+      "status": "planned"
+    },
+    {
+      "name": "observability-starter",
+      "description": "Add logs, metrics, and traces to agent-enabled services.",
+      "family": "llm-data",
+      "url": "https://github.com/infoautoforgeai-a11y/observability-starter",
+      "status": "planned"
+    }
+  ]
+}
